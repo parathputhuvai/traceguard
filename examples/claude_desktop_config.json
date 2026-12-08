@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "traceguard": {
+      "command": "python3",
+      "args": ["-m", "traceguard"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
